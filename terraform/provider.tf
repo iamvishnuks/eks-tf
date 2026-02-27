@@ -1,5 +1,5 @@
 provider "aws" {
-    region = "${var.AWS_REGION}"
+  region = var.AWS_REGION
 }
 provider "kubernetes" {
   host                   = module.eks.cluster_endpoint
