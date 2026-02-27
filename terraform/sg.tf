@@ -1,6 +1,6 @@
 resource "aws_security_group" "node_group_one" {
   name_prefix = "node_group_one"
-  vpc_id      = "${aws_vpc.prod-vpc.id}"
+  vpc_id      = aws_vpc.prod-vpc.id
 
   ingress {
     from_port = 22

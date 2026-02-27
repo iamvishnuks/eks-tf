@@ -5,7 +5,7 @@ module "eks" {
   cluster_name    = local.cluster_name
   cluster_version = "1.22"
 
-  vpc_id     = "${aws_vpc.prod-vpc.id}"
+  vpc_id     = aws_vpc.prod-vpc.id
   subnet_ids = local.subnet_ids
 
   eks_managed_node_group_defaults = {
